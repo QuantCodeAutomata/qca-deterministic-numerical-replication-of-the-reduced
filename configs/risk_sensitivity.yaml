@@ -1,0 +1,22 @@
+# Risk-sensitivity sweep manifest for Figure 4 robustness analysis.
+# Defines the four (gamma, gamma_T) combinations used in the paper.
+
+risk_sensitivity:
+  gamma_low: 1.0e-3
+  gamma_high: 1.0e-2
+  gamma_T_low: 2.0e-4
+  gamma_T_high: 2.0e-3
+
+  combinations:
+    - label: "low_low"
+      gamma: 1.0e-3
+      gamma_T: 2.0e-4
+    - label: "low_high"
+      gamma: 1.0e-3
+      gamma_T: 2.0e-3
+    - label: "high_low"
+      gamma: 1.0e-2
+      gamma_T: 2.0e-4
+    - label: "high_high"
+      gamma: 1.0e-2
+      gamma_T: 2.0e-3

@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+.eggs/
+*.so
+.env
+.venv/
+venv/
+*.npz
+*.h5
+*.hdf5
+*.log
+.DS_Store
